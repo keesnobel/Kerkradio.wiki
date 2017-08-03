@@ -3,6 +3,7 @@ Download [Etcher](https://etcher.io/) om de image op een microsd kaart te 'brand
 
 open verkenner en plaats het bestand ssh op de microsd kaart.
 en maak een bestand wpa_supplicant.conf aan op de microsd kaart met daarin de naar jou aangepaste netwerkinstellingen.
+
     network={
         ssid="netwerknaam"
         proto=WPA
