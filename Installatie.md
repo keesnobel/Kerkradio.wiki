@@ -4,7 +4,7 @@
     sudo apt-get install python-smbus -y
     sudo apt-get install mpd mpc -y
 
-en in de crontab
+##In de crontab
     
     sudo crontab -e
 
@@ -13,7 +13,9 @@ plaats je
     @reboot sh /home/pi/Kerkradio/launcher.sh
 
 zodat bij een reboot het programma geladen wordt.
----------------------------------------------------------
+
+##edit /etc/mpd.conf
+
     sudo nano /etc/mpd.conf
 
 verander in /etc/mpd.conf mixer type hardware naar software
