@@ -28,7 +28,9 @@ wachtwoord = raspberry
 
 # setup in de rpi.
     sudo raspi-config
-verander je wachtwoord
+verander je wachtwoord.  
+en zet onder 'interfacing options' i2c aan.  
+
 ## Installeer benodigdheden.
 
     sudo apt-get update && sudo apt-get upgrade -y
