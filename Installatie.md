@@ -16,11 +16,15 @@ En maak een bestand wpa_supplicant.conf aan op de microsd kaart met daarin de na
     }
 
 ### verbinden met rpi
+
 download [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
 open putty maak verbinding met de rpi.
+
 hostname = raspberry
+
 login naam = pi.
+
 wachtwoord raspberry
 
 ## Installeer benodigdheden.
