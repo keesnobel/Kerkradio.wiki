@@ -1,1 +1,1 @@
-![gpio](https://goo.gl/images/5rAEE2)
+![gpio](https://drive.google.com/file/d/0B-Tqk4a5HaLUdWRSUThudTdzcTg/view?usp=sharing)
