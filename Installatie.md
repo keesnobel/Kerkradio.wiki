@@ -34,6 +34,7 @@ verander je wachtwoord
     sudo apt-get update && sudo apt-get upgrade -y
     sudo apt-get install python-smbus -y
     sudo apt-get install mpd mpc -y
+    sudo apt-get install git -y
 
 ## In de crontab
     
