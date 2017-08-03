@@ -1,1 +1,1 @@
-![gpio](https://github.com/keesnobel/Kerkradio/blob/master/Afbeeldingen/pi3_gpio%20(1).png)
+![gpio](https://github.com/keesnobel/Kerkradio/blob/master/Afbeeldingen/pi3_gpio_kerkradio.png)
