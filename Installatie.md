@@ -22,8 +22,8 @@ download [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
 open putty maak verbinding met de rpi.
 
-hostname = raspberry  
-login naam = pi.  
+hostname = raspberrypi  
+login naam = pi  
 wachtwoord = raspberry  
 
 # setup in de rpi.
@@ -31,8 +31,7 @@ wachtwoord = raspberry
 verander je wachtwoord
 ## Installeer benodigdheden.
 
-    sudo apt-get update
-    sudo apt-get upgrade
+    sudo apt-get update && sudo apt-get upgrade -y
     sudo apt-get install python-smbus -y
     sudo apt-get install mpd mpc -y
 
