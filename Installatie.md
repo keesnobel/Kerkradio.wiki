@@ -4,7 +4,7 @@
     sudo apt-get install python-smbus -y
     sudo apt-get install mpd mpc -y
 
-##In de crontab
+## In de crontab
     
     sudo crontab -e
 
@@ -14,7 +14,7 @@ plaats je
 
 zodat bij een reboot het programma geladen wordt.
 
-##edit /etc/mpd.conf
+## Edit /etc/mpd.conf
 
     sudo nano /etc/mpd.conf
 
