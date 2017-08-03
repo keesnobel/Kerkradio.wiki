@@ -1,4 +1,4 @@
-****************# microsd kaart maken
+# microsd kaart maken
 
 Download de [Raspbian image](https://downloads.raspberrypi.org/raspbian_lite_latest)
 
@@ -77,9 +77,10 @@ zodat bij een reboot het programma geladen wordt.
 	}
 	#
 
-### zet mixer op juiste volume.
-
-     amixer cset numid=1 95%
-
 ## reboot
     sudo reboot
+
+### zet mixer op juiste volume.
+     amixer cset numid=1 95%
+
+
