@@ -13,7 +13,8 @@ plaats je
     @reboot sh /home/pi/Kerkradio/launcher.sh
 
 zodat bij een reboot het programma geladen wordt.
-
+---------------------------------------------------------
+    sudo nano /etc/mpd.conf
 
 verander in /etc/mpd.conf mixer type hardware naar software
 
