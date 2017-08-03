@@ -1,1 +1,1 @@
-Optionele of betere componenten
+![hifiberry](https://www.kiwi-electronics.nl/image/cache/data/products/raspberry-pi/zero/phat/KW-1878-1-1000x667.jpg)
