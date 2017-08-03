@@ -44,9 +44,9 @@ verander je wachtwoord
     chmod +x Kerkradio/launcher.sh
     chmod +x Kerkradio/kerkradio.py
 
-### In de crontab
+### In de crontab (kies nano -- optie 2)
     
-    (crontab -l && echo "@reboot sh /home/pi/Kerkradio/launcher.sh") | crontab -
+    crontab -e
 
 plaats je
 
