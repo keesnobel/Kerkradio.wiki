@@ -10,8 +10,6 @@ En maak een bestand wpa_supplicant.conf aan op de microsd kaart met daarin de na
 
     network={
         ssid="netwerknaam"
-        proto=WPA
-        key_mgmt=WPA-PSK
         psk="wachtwoord"
     }
 
