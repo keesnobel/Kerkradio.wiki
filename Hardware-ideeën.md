@@ -1,2 +1,5 @@
 [hifiberry miniamp](https://www.kiwi-electronics.nl/hifiberry-miniamp?search=amp)
 ![hifiberry](https://www.kiwi-electronics.nl/image/cache/data/products/raspberry-pi/zero/phat/KW-1878-1-1000x667.jpg)
+
+[ADAFRUIT I2S 3W STEREO SPEAKER BONNET FOR RASPBERRY PI](https://www.kiwi-electronics.nl/adafruit-i2s-3w-stereo-speaker-bonnet-for-raspberry-pi?search=speaker)
+![ADAFRUIT I2S 3W STEREO SPEAKER BONNET FOR RASPBERRY PI](https://www.kiwi-electronics.nl/image/cache/data/products/adafruit/raspberrypi/ADA-3346-2-1000x667.jpg)
