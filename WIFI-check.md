@@ -4,4 +4,5 @@
     crontab -e
 
 en voeg regel toe aan crontab   
+
     */1 * * * * sudo /usr/local/bin/WiFi_Check
