@@ -1,9 +1,10 @@
-sudo apt-get update
-sudo apt-get upgrade
-sudo apt-get install python-smbus -y
-sudo apt-get install mpd mpc -y
-crontab -e
-@reboot sh /home/pi/Kerkradio/launcher.sh
+
+    sudo apt-get update
+    sudo apt-get upgrade
+    sudo apt-get install python-smbus -y
+    sudo apt-get install mpd mpc -y
+    crontab -e
+    @reboot sh /home/pi/Kerkradio/launcher.sh
 
 verander in /etc/mpd.conf mixer type hardware naar software
 
