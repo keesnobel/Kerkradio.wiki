@@ -6,13 +6,14 @@
 
 en in de crontab
     
-    crontab -e
+    sudo crontab -e
 
 plaats je
 
     @reboot sh /home/pi/Kerkradio/launcher.sh
 
 zodat bij een reboot het programma geladen wordt.
+
 
 verander in /etc/mpd.conf mixer type hardware naar software
 
