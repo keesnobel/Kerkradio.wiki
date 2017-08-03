@@ -8,6 +8,8 @@ Maak een leeg bestand met de naam ssh aan op de microsd kaart.
 
 En maak een bestand wpa_supplicant.conf aan op de microsd kaart met daarin de naar jou aangepaste netwerkinstellingen.
 
+    ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+    update_config=1
     network={
         ssid="netwerknaam"
         psk="wachtwoord"
@@ -23,6 +25,9 @@ hostname = raspberry
 login naam = pi.  
 wachtwoord = raspberry  
 
+# setup in de rpi.
+    sudo raspi-config
+verander je wachtwoord
 ## Installeer benodigdheden.
 
     sudo apt-get update
