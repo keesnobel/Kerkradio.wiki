@@ -2,8 +2,8 @@ Welkom bij de Kerkradio wiki!
 
 ***
 Prototype 
-![dicht](Afbeeldingen/20170725_141258.jpg)
+![dicht](https://github.com/keesnobel/Kerkradio/blob/master/Afbeeldingen/20170725_141258.jpg)
 
 ***
 De binnenkant
-![open](Afbeeldingen/20170725_141316.jpg)
+![open](https://github.com/keesnobel/Kerkradio/blob/master/Afbeeldingen/20170725_141316.jpg)
