@@ -10,3 +10,7 @@
 ***
 ### [Adafruit MAX98357 I2S Class-D Mono Amp](https://learn.adafruit.com/adafruit-max98357-i2s-class-d-mono-amp)
 ![Adafruit MAX98357 I2S Class-D Mono Amp](https://cdn-learn.adafruit.com/assets/assets/000/032/638/medium800/adafruit_products_3006_iso_ORIG.jpg?1464033940)
+***
+### [Strapubox 5002 Universele behuizing 168 x 117 x 56 ABS Zwart-grijs 1 stuks](https://www.conrad.nl/nl/strapubox-5002-universele-behuizing-168-x-117-x-56-abs-zwart-grijs-1-stuks-522163.html)  
+deze is wel iets kleiner  
+![kassie](https://asset.conrad.com/media10/isa/160267/c1/-/nl/522163_RB_00_FB/strapubox-5002-universele-behuizing-168-x-117-x-56-abs-zwart-grijs-1-stuks.jpg?x=520&y=520)
