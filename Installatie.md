@@ -38,7 +38,7 @@ verander je wachtwoord
 
 ## In de crontab
     
-    sudo crontab -e
+    (crontab -l && echo "@reboot sh /home/pi/Kerkradio/launcher.sh") | crontab -
 
 plaats je
 
