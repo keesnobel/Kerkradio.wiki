@@ -37,6 +37,8 @@ en zet onder 'interfacing options' i2c aan.
     sudo apt-get install python-smbus -y
     sudo apt-get install mpd mpc -y
     sudo apt-get install git -y
+    sudo apt-get install build-essential python-dev python-pip
+    sudo pip install psutil
 
 ### clone het programma van git
     git clone https://github.com/keesnobel/Kerkradio.git
