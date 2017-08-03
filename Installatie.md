@@ -1,4 +1,4 @@
-# microsd kaart maken
+****************# microsd kaart maken
 
 Download de [Raspbian image](https://downloads.raspberrypi.org/raspbian_lite_latest)
 
@@ -58,11 +58,11 @@ plaats je
 
 zodat bij een reboot het programma geladen wordt.
 
-## Edit /etc/mpd.conf
+### Edit /etc/mpd.conf
 
     sudo nano /etc/mpd.conf
 
-verander in /etc/mpd.conf mixer type hardware naar software
+### verander in /etc/mpd.conf mixer_type "hardware" naar software
 
 	# An example of an ALSA output:
 	#
@@ -76,3 +76,10 @@ verander in /etc/mpd.conf mixer type hardware naar software
 	#       mixer_index     "0"             # optional
 	}
 	#
+
+### zet mixer op juiste volume.
+
+     amixer cset numid=1 95%
+
+## reboot
+    sudo reboot
