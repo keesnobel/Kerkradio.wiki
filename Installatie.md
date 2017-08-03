@@ -1,3 +1,5 @@
+# microsd kaart maken
+
 Download de [Raspbian image](https://downloads.raspberrypi.org/raspbian_lite_latest)
 
 Download [Etcher](https://etcher.io/) om de image op een microsd kaart te 'branden'.
@@ -12,6 +14,14 @@ En maak een bestand wpa_supplicant.conf aan op de microsd kaart met daarin de na
         key_mgmt=WPA-PSK
         psk="wachtwoord"
     }
+
+### verbinden met rpi
+download [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+
+open putty maak verbinding met de rpi.
+hostname = raspberry
+login naam = pi.
+wachtwoord raspberry
 
 ## Installeer benodigdheden.
 
