@@ -21,11 +21,9 @@ download [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
 
 open putty maak verbinding met de rpi.
 
-hostname = raspberry
-
-login naam = pi.
-
-wachtwoord raspberry
+1 hostname = raspberry
+2 login naam = pi.
+3 wachtwoord = raspberry
 
 ## Installeer benodigdheden.
 
