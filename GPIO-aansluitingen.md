@@ -1,1 +1,1 @@
-![gpio](https://drive.google.com/file/d/0B-Tqk4a5HaLUdWRSUThudTdzcTg/view?usp=sharing)
+![gpio](https://github.com/keesnobel/Kerkradio/blob/master/Afbeeldingen/pi3_gpio%20(1).png)
