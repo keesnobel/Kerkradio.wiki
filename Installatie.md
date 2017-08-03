@@ -16,8 +16,9 @@ En maak een bestand wpa_supplicant.conf aan op de microsd kaart met daarin de na
     }
 
 ### verbinden met rpi
+wacht een aantal minuten als je voor het eerst de pi boot.
 
-download [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html)
+download [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) op de pc
 
 open putty maak verbinding met de rpi.
 
