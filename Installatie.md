@@ -36,6 +36,9 @@ verander je wachtwoord
     sudo apt-get install mpd mpc -y
     sudo apt-get install git -y
 
+## clone het programma van git
+    git clone https://github.com/keesnobel/Kerkradio.git
+
 ## In de crontab
     
     (crontab -l && echo "@reboot sh /home/pi/Kerkradio/launcher.sh") | crontab -
