@@ -3,5 +3,5 @@
     sudo chmod 0755 /usr/local/bin/WiFi_Check
     crontab -e
 
-en voeg regel toe aan crontab
+en voeg regel toe aan crontab   
     */1 * * * * sudo /usr/local/bin/WiFi_Check
