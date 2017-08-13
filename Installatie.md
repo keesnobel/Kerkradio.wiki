@@ -49,6 +49,7 @@ en zet onder 'interfacing options' i2c aan.
     chmod +x Kerkradio/kerkradio.py
 
 ### In de crontab (kies nano -- optie 2)
+### maar opstarten via [[systemd|systemd]] is beter
     
     crontab -e
 
@@ -83,7 +84,7 @@ zodat bij een reboot het programma geladen wordt.
 ### zet mixer op juiste volume.
      amixer cset numid=1 95%
 
-# systemd
+# systemd[systemd]
     sudo nano /lib/systemd/system/kerkradio.service  
 
 ### zet de volgende text daarin
