@@ -83,7 +83,7 @@ zodat bij een reboot het programma geladen wordt.
 ### zet mixer op juiste volume.
      amixer cset numid=1 95%
 
-## systemd
+# systemd
     sudo nano /lib/systemd/system/kerkradio.service  
 
 ### zet de volgende text daarin
@@ -94,7 +94,7 @@ zodat bij een reboot het programma geladen wordt.
 
     [Service]
     Type=idle
-    ExecStart=/usr/bin/python /home/pi/Kerkradio/kerkradio.py
+    ExecStart=/usr/bin/python /home/pi/Kerkradio/kerkradio.py > /home/pi/kerkradio.log 2>&1
 
-   [Install]
-   WantedBy=multi-user.target
+    [Install]
+    WantedBy=multi-user.target
