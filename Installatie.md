@@ -84,15 +84,17 @@ zodat bij een reboot het programma geladen wordt.
      amixer cset numid=1 95%
 
 ## systemd
-    sudo nano /lib/systemd/system/kerkradio.service
+    sudo nano /lib/systemd/system/kerkradio.service  
+
+### zet de volgende text daarin
 
     [Unit]
-Description=My Script Service
-After=multi-user.target
+    Description=kerkradio Service
+    After=multi-user.target
 
-[Service]
-Type=idle
-ExecStart=/usr/bin/python /home/pi/myscript.py
+    [Service]
+    Type=idle
+    ExecStart=/usr/bin/python /home/pi/Kerkradio/kerkradio.py
 
-[Install]
-WantedBy=multi-user.target
+   [Install]
+   WantedBy=multi-user.target
