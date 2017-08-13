@@ -97,4 +97,14 @@ zodat bij een reboot het programma geladen wordt.
     ExecStart=/usr/bin/python /home/pi/Kerkradio/kerkradio.py > /home/pi/kerkradio.log 2>&1
 
     [Install]
-    WantedBy=multi-user.target
+    WantedBy=multi-user.target  
+
+### permissies
+    sudo chmod 644 /lib/systemd/system/kerkradio.service
+
+### configure systemd
+    sudo systemctl daemon-reload  
+    sudo systemctl enable kerkradio.service  
+    sudo reboot  
+### check
+    sudo systemctl status kerkradio.service
